@@ -1,0 +1,2 @@
+Welcome to the Week13Clocks wiki!
+In this program the user enters in an hour, a minute, a second, and the time of day (am or pm). The program then takes these inpute and counts down the time second by second
